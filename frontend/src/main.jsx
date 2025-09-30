@@ -1,5 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import "stream-chat-react/dist/css/v2/index.css"; // stream chat css should be imported before your custom css
 import "./index.css";
 import App from "./App.jsx";
 

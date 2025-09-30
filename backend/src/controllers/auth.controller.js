@@ -25,7 +25,7 @@ export async function signup(req, res) {
     }
 
     const idx = Math.floor(Math.random() * 100) + 1; // Random number between 1 and 100
-    const randomAvatar = `https://api.multiavatar.com/${idx}.png`;
+    const randomAvatar = `https://avatar.iran.liara.run/public/${idx}.png`;
 
     const newUser = await User.create({
       email,
